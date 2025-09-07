@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doorashada Madaxweynaha 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LOGIN PAGE -->
+  <div id="loginPage" class="page">
+    <h2>Fadlan soo gal si aad u codeyso</h2>
+    <form id="loginForm">
+      <input type="text" id="name" placeholder="Magacaaga" required>
+      <input type="email" id="email" placeholder="Gmail-kaaga" required>
+      <button type="submit">Soo Gal</button>
+    </form>
+  </div>
+
+  <!-- VOTING PAGE -->
+  <div id="votingPage" class="hidden">
+    <header>
+      <h1>Doorashada Madaxweynaha 2025</h1>
+      <p>Doora musharaxa aad rabto, codkaaga waa muhiim 🗳</p>
+    </header>
+
+    <section class="candidates">
+      <div class="candidate">
+        <img src="Framajo.jpg" alt="Musharax 1">
+        <h3>Musharax 1: C/raxmaan C/shakuur</h3>
+        <p>Votes: <span id="votes1">0</span></p>
+        <button onclick="vote(1)">Cod u dhiib</button>
+      </div>
+
+      <div class="candidate">
+        <img src="images (1).jpg" alt="Musharax 2">
+        <h3>Musharax 2: Kheyre</h3>
+        <p>Votes: <span id="votes2">0</span></p>
+        <button onclick="vote(2)">Cod u dhiib</button>
+      </div>
+
+      <div class="candidate">
+        <img src="Xamza.jpeg" alt="Musharax 3">
+        <h3>Musharax 3: Eng Xamza</h3>
+        <p>Votes: <span id="votes3">0</span></p>
+        <button onclick="vote(3)">Cod u dhiib</button>
+      </div>
+
+      <div class="candidate">
+        <img src="Kheyre.jpg" alt="Musharax 4">
+        <h3>Musharax 4: Xasan Sheekh</h3>
+        <p>Votes: <span id="votes4">0</span></p>
+        <button onclick="vote(4)">Cod u dhiib</button>
+      </div>
+
+      <div class="candidate">
+        <img src="licensed-image.webp" alt="Musharax 5">
+        <h3>Musharax 5: Sheekh Shariif</h3>
+        <p>Votes: <span id="votes5">0</span></p>
+        <button onclick="vote(5)">Cod u dhiib</button>
+      </div>
+    </section>
+
+    <section>
+      <button onclick="showWinner()">Natiijada Guud</button>
+      <p id="winner"></p>
+    </section>
+
+    <footer>
+      <p>© 2025 Doorashooyinka Qaranka</p>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script src="inerective.js"></script>
+</body>
+</html>
